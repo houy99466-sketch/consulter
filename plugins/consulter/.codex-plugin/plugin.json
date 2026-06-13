@@ -1,0 +1,22 @@
+{
+  "name": "consulter",
+  "version": "0.1.0",
+  "description": "Personal context plugin that injects a local profile by default and reads a private diary only on explicit /consulter requests.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Consulter",
+    "shortDescription": "Local personal context for Codex.",
+    "longDescription": "Consulter gives Codex a configurable local profile context on every prompt, while keeping diary content opt-in behind /consulter. It is designed for personalized advice, profile maintenance, and document-filling workflows without publishing private data.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": ["Personalization", "Local Files"],
+    "defaultPrompt": [
+      "/consulter Use my profile and diary to analyze this.",
+      "Rewrite this resume experience using my profile.",
+      "Save the new durable fact I just mentioned."
+    ]
+  }
+}

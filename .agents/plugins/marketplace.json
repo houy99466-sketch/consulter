@@ -1,0 +1,20 @@
+{
+  "name": "consulter-marketplace",
+  "interface": {
+    "displayName": "Consulter Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "consulter",
+      "source": {
+        "source": "local",
+        "path": "./plugins/consulter"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

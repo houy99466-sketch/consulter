@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$PLUGIN_ROOT/scripts/consulter_context.py\"",
+            "commandWindows": "py -3 \"%PLUGIN_ROOT%\\scripts\\consulter_context.py\"",
+            "timeout": 10,
+            "statusMessage": "Loading Consulter profile context"
+          }
+        ]
+      }
+    ]
+  }
+}
